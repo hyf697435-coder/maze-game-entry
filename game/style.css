@@ -1,0 +1,35 @@
+/* Lantern Deep page shell: the game itself is one canvas, scaled to fit. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: radial-gradient(1200px 700px at 50% 30%, #1b2a52 0%, #0a1128 55%, #05081a 100%);
+  color: #f5e9c9;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+#board {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(255, 196, 86, 0.25);
+  background: #0a1128;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#hint {
+  margin: 10px 4px 0;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: #cdbd8f;
+}
+@media (max-height: 780px) { #hint { display: none; } }
+/* At exactly stage size the canvas fills the viewport edge to edge. */
+@media (max-width: 1300px) { #stage { padding: 0; } #board { border-radius: 0; } }

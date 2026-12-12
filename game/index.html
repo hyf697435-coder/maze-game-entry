@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deep — a maze of keys, gates and oxygen</title>
+<meta name="description" content="Five seeded mazes, one lantern, not quite enough air. Find the brass key, open the gate, reach the golden exit.">
+<meta name="theme-color" content="#0a1128">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="board" width="1280" height="720" aria-label="Lantern Deep maze game"></canvas>
+  <p id="hint">WASD / arrows to move &middot; click a corridor to walk there &middot; Q pulse &middot; E hammer &middot; F flare &middot; P pause &middot; R restart &middot; M mute</p>
+</main>
+<script src="src/maze-generation.js"></script>
+<script src="src/sound-effects.js"></script>
+<script src="src/game-world.js"></script>
+<script src="src/render-board.js"></script>
+<script src="src/player-input.js"></script>
+<script src="src/screenshot-scenes.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
